@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khidmat Inc — Serving Those in Need</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <script src="https://js.stripe.com/v3/"></script>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header class="nav-header">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <img src="KhidmatInclogo.png" alt="Khidmat Inc" class="logo-img" />
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#disaster-relief">Disaster Relief</a></li>
+          <li><a href="#get-help">Get Help</a></li>
+          <li><a href="#donate" class="btn btn-nav">Donate</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" aria-label="Toggle menu" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#about" onclick="toggleMenu()">About</a></li>
+        <li><a href="#programs" onclick="toggleMenu()">Programs</a></li>
+        <li><a href="#how-we-work" onclick="toggleMenu()">How We Work</a></li>
+        <li><a href="#disaster-relief" onclick="toggleMenu()">Disaster Relief</a></li>
+        <li><a href="#get-help" onclick="toggleMenu()">Get Help</a></li>
+        <li><a href="#donate" onclick="toggleMenu()">Donate</a></li>
+        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <p class="hero-eyebrow">501(c)(3) Tax-Exempt Non-Profit</p>
+      <h1>Helping Hands<br />for Hard Times</h1>
+      <p class="hero-sub">
+        Khidmat Inc provides emergency funds and charitable support to individuals
+        and families facing emotional or financial hardship — because no one should
+        face their hardest days alone.
+      </p>
+      <div class="hero-actions">
+        <a href="#get-help" class="btn btn-primary">Apply for Assistance</a>
+        <a href="#donate" class="btn btn-outline">Support Our Mission</a>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/></svg>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <section class="stats-band">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">Resources to Charitable Causes</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">$0</span>
+        <span class="stat-label">Fees Charged to Recipients</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">1–2×</span>
+        <span class="stat-label">Monthly Programs</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">501(c)(3)</span>
+        <span class="stat-label">Tax-Exempt Status</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container two-col">
+      <div class="col-text">
+        <p class="section-eyebrow">Who We Are</p>
+        <h2>Our Mission</h2>
+        <p>
+          Khidmat Inc exists to provide a broad range of social services for
+          individuals and families going through emotional or financial hardship.
+          Recognizing the immense strain that hardship places on people,
+          we offer both immediate emergency relief and longer-term charitable support.
+        </p>
+        <p>
+          As a public charity, we are funded entirely by contributions and receipts
+          from exempt activities — more than 33.33% of our support comes from
+          community donations. We do not charge membership or other fees, and
+          100% of our time and resources are dedicated to our charitable mission
+          and associated operational expenses.
+        </p>
+        <div class="integrity-list">
+          <h3>Our Commitments</h3>
+          <ul>
+            <li>&#10003; We do <strong>not</strong> support political candidates</li>
+            <li>&#10003; We do <strong>not</strong> distribute earnings to board members or officers</li>
+            <li>&#10003; We do <strong>not</strong> focus on non-exempt business activities</li>
+            <li>&#10003; We do <strong>not</strong> seek to influence legislation</li>
+            <li>&#10003; We do <strong>not</strong> provide commercial insurance</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-visual">
+        <div class="about-card">
+          <div class="about-icon-wrap">
+            <span class="about-icon">&#10084;</span>
+          </div>
+          <h3>Built on Community</h3>
+          <p>
+            Khidmat — meaning <em>"service"</em> — reflects our core belief that
+            communities grow stronger when we lift each other up. Every grant
+            and program is driven by compassion, dignity, and respect.
+          </p>
+          <hr class="card-divider" />
+          <div class="location-info">
+            <p><strong>&#128205; Primary Location</strong></p>
+            <p>9400 Fircrest Ln<br />San Ramon, CA 94583</p>
+            <p><strong>&#127760; Also Available Virtually</strong></p>
+            <p>Programs held once or twice monthly</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="section section-alt" id="programs">
+    <div class="container">
+      <p class="section-eyebrow center">What We Do</p>
+      <h2 class="center">Programs &amp; Services</h2>
+      <p class="section-intro center">
+        All programs are free of charge. Participants are individuals and families
+        experiencing emotional or financial difficulties. Programs occur one to two
+        times per month, in person in San Ramon, CA or virtually.
+      </p>
+      <div class="programs-grid">
+
+        <div class="program-card">
+          <div class="program-icon">&#127968;</div>
+          <h3>Housing &amp; Rent Assistance</h3>
+          <p>
+            Emergency funds to help families remain housed during periods of
+            financial crisis, preventing eviction and displacement.
+          </p>
+        </div>
+
+        <div class="program-card">
+          <div class="program-icon">&#127859;</div>
+          <h3>Grocery &amp; Food Support</h3>
+          <p>
+            Direct grants to ensure individuals and families have access to
+            nutritious food during times of immediate hardship.
+          </p>
+        </div>
+
+        <div class="program-card">
+          <div class="program-icon">&#9889;</div>
+          <h3>Utility Bill Relief</h3>
+          <p>
+            Assistance with electricity, water, gas, and other essential
+            utilities to keep homes safe and functioning.
+          </p>
+        </div>
+
+        <div class="program-card">
+          <div class="program-icon">&#128106;</div>
+          <h3>Family Emergency Funds</h3>
+          <p>
+            Rapid-response grants to address urgent and unexpected financial
+            needs that fall outside other program categories.
+          </p>
+        </div>
+
+        <div class="program-card">
+          <div class="program-icon">&#128149;</div>
+          <h3>Emotional Support Services</h3>
+          <p>
+            Connecting families facing hardship with resources and compassionate
+            guidance to help navigate difficult circumstances.
+          </p>
+        </div>
+
+        <div class="program-card">
+          <div class="program-icon">&#128200;</div>
+          <h3>Longer-Term Charitable Support</h3>
+          <p>
+            Sustained assistance programs for families working toward
+            stability, going beyond immediate emergency relief.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE WORK -->
+  <section class="section" id="how-we-work">
+    <div class="container">
+      <p class="section-eyebrow center">Transparency &amp; Accountability</p>
+      <h2 class="center">How We Work</h2>
+      <p class="section-intro center">
+        Khidmat Inc is committed to fair, transparent, and ethical practices in every
+        step — from selecting recipients to ensuring funds reach their intended purpose.
+      </p>
+
+      <div class="how-grid">
+
+        <!-- Recipient Selection -->
+        <div class="how-card">
+          <div class="how-card-header">
+            <span class="how-icon">&#128269;</span>
+            <h3>Recipient Selection Criteria</h3>
+          </div>
+          <p>
+            Our selection process involves a comprehensive needs assessment evaluating
+            each applicant's situation holistically. We consider:
+          </p>
+          <ul class="how-list">
+            <li>
+              <span class="how-bullet">&#128176;</span>
+              <div><strong>Income Level</strong>Financial standing relative to hardship threshold</div>
+            </li>
+            <li>
+              <span class="how-bullet">&#9888;</span>
+              <div><strong>Severity of Need</strong>Urgency and immediacy of the situation</div>
+            </li>
+            <li>
+              <span class="how-bullet">&#128106;</span>
+              <div><strong>Family Size</strong>Number of dependents affected</div>
+            </li>
+            <li>
+              <span class="how-bullet">&#127919;</span>
+              <div><strong>Potential Impact</strong>How meaningful the assistance will be to the recipient's stability</div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Fund Distribution -->
+        <div class="how-card">
+          <div class="how-card-header">
+            <span class="how-icon">&#128184;</span>
+            <h3>Fund Distribution &amp; Oversight</h3>
+          </div>
+          <p>
+            Funds are distributed directly and securely to recipients through designated
+            channels such as electronic transfers. To ensure proper use:
+          </p>
+          <ul class="how-list">
+            <li>
+              <span class="how-bullet">&#128203;</span>
+              <div><strong>Receipts &amp; Invoices</strong>We request receipts or invoices for expenses related to approved assistance</div>
+            </li>
+            <li>
+              <span class="how-bullet">&#128222;</span>
+              <div><strong>Regular Follow-Ups</strong>Check-ins are conducted with recipients to verify proper use of funds</div>
+            </li>
+            <li>
+              <span class="how-bullet">&#128196;</span>
+              <div><strong>Documentation</strong>All distributions are documented and tracked internally</div>
+            </li>
+            <li>
+              <span class="how-bullet">&#128269;</span>
+              <div><strong>Financial Oversight</strong>Ensures alignment with the stated charitable purpose at all times</div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Conflict of Interest -->
+        <div class="how-card how-card-full">
+          <div class="how-card-header">
+            <span class="how-icon">&#9878;</span>
+            <h3>Conflict of Interest Policy</h3>
+          </div>
+          <p>
+            Khidmat Inc is firmly committed to integrity and ethical conduct in all of its operations.
+            <strong>Board members, their relatives, and members of the selection committee (or their relatives)
+            are not eligible to receive Khidmat Inc donation funds.</strong>
+          </p>
+          <p>
+            The organization ensures that the selection process for recipients is fair, transparent,
+            and based on predetermined criteria to prevent bias. Khidmat Inc takes active measures
+            to prevent conflicts of interest and ensure that resources are allocated fairly and
+            in accordance with its stated mission and objectives.
+          </p>
+          <div class="policy-pillars">
+            <div class="pillar">
+              <span>&#9878;</span>
+              <p><strong>Fair Selection</strong><br />Criteria-based, bias-free process</p>
+            </div>
+            <div class="pillar">
+              <span>&#128683;</span>
+              <p><strong>No Insider Benefit</strong><br />Board &amp; relatives ineligible for funds</p>
+            </div>
+            <div class="pillar">
+              <span>&#128269;</span>
+              <p><strong>Transparent Process</strong><br />Documented and accountable decisions</p>
+            </div>
+            <div class="pillar">
+              <span>&#127919;</span>
+              <p><strong>Mission Alignment</strong><br />100% resources toward charitable goals</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DISASTER RELIEF -->
+  <section class="section section-alt" id="disaster-relief">
+    <div class="container">
+      <p class="section-eyebrow center">Emergency Response</p>
+      <h2 class="center">Disaster Relief</h2>
+      <p class="section-intro center">
+        Khidmat Inc responds to natural disasters and emergencies by providing
+        immediate charitable assistance — both directly and through trusted
+        exempt partner organizations on the ground.
+      </p>
+
+      <div class="disaster-grid">
+        <div class="disaster-goods">
+          <h3>What We Distribute</h3>
+          <p>During disaster relief efforts, we provide funds and goods to address immediate needs:</p>
+          <div class="goods-list">
+            <div class="goods-item">
+              <span class="goods-icon">&#127869;</span>
+              <div>
+                <strong>Meal Kits</strong>
+                <p>Nutritious meal kits containing food items to sustain individuals and families during crisis.</p>
+              </div>
+            </div>
+            <div class="goods-item">
+              <span class="goods-icon">&#129529;</span>
+              <div>
+                <strong>Emergency Supplies</strong>
+                <p>Blankets, clothing, and hygiene kits to address immediate needs and provide comfort to those affected.</p>
+              </div>
+            </div>
+            <div class="goods-item">
+              <span class="goods-icon">&#129657;</span>
+              <div>
+                <strong>Medical Supplies</strong>
+                <p>Over-the-counter medicines and first-aid kits to address common health concerns among disaster survivors.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="disaster-process">
+          <h3>Selection &amp; Distribution Process</h3>
+          <div class="disaster-step">
+            <div class="ds-num">1</div>
+            <div>
+              <strong>Vulnerability Assessment</strong>
+              <p>Priority given to children, the elderly, persons with disabilities, and those living in poverty.</p>
+            </div>
+          </div>
+          <div class="disaster-step">
+            <div class="ds-num">2</div>
+            <div>
+              <strong>Needs Assessment</strong>
+              <p>Thorough evaluation of immediate and long-term needs of affected populations.</p>
+            </div>
+          </div>
+          <div class="disaster-step">
+            <div class="ds-num">3</div>
+            <div>
+              <strong>Community Engagement</strong>
+              <p>Collaboration with local communities, leaders, and stakeholders to ensure culturally responsive relief.</p>
+            </div>
+          </div>
+          <div class="disaster-step">
+            <div class="ds-num">4</div>
+            <div>
+              <strong>Monitoring &amp; Accountability</strong>
+              <p>Receipts, invoices, photographic/video evidence, and site visits ensure funds reach intended recipients.</p>
+            </div>
+          </div>
+          <div class="disaster-step">
+            <div class="ds-num">5</div>
+            <div>
+              <strong>Partner Distribution</strong>
+              <p>Funds provided to reliable exempt organizations with on-the-ground capacity for efficient delivery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="disaster-policy">
+        <span class="disaster-policy-icon">&#9878;</span>
+        <div>
+          <strong>Conflict of Interest — Disaster Relief</strong>
+          <p>
+            In accordance with our commitment to integrity, board members, their relatives,
+            and members of the selection committee are <strong>not eligible</strong> to receive
+            funds or goods distributed through our disaster relief efforts.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GET HELP -->
+  <section class="section" id="get-help">
+    <div class="container">
+      <p class="section-eyebrow center">Apply for Assistance</p>
+      <h2 class="center">Get Help</h2>
+      <p class="section-intro center">
+        If you or your family are facing financial or emotional hardship, we are
+        here to help. Please reach out — all inquiries are treated with complete
+        confidentiality and respect.
+      </p>
+      <div class="help-steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Reach Out</h3>
+          <p>Contact us by email or phone. No application fee. No prior membership required.</p>
+        </div>
+        <div class="step-arrow">&#8594;</div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Speak with Us</h3>
+          <p>A volunteer will connect with you to understand your situation and your needs.</p>
+        </div>
+        <div class="step-arrow">&#8594;</div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Receive Support</h3>
+          <p>Based on available resources and your needs, grants or assistance are arranged directly.</p>
+        </div>
+      </div>
+      <div class="help-cta">
+        <a href="#contact" class="btn btn-primary">Contact Us to Apply</a>
+        <p class="help-note">
+          &#128274; All information shared is kept strictly confidential.
+          Khidmat Inc does not charge any fees for its services.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DONATE -->
+  <section class="section section-donate" id="donate">
+    <div class="container donate-inner">
+      <div class="donate-text">
+        <p class="section-eyebrow light">Make a Difference</p>
+        <h2>Support Our Mission</h2>
+        <p>
+          Your generous contribution directly funds emergency grants and
+          charitable programs for families in need. As a 501(c)(3) tax-exempt
+          organization, your donation may be tax-deductible.
+        </p>
+        <ul class="donate-bullets">
+          <li>&#10003; 100% of donations go toward charitable programs</li>
+          <li>&#10003; Tax-deductible under IRS 501(c)(3)</li>
+          <li>&#10003; No administrative overhead diverted to insiders</li>
+          <li>&#10003; Transparent, community-funded public charity</li>
+        </ul>
+      </div>
+      <div class="donate-card">
+        <h3>How to Donate</h3>
+        <p>
+          To make a donation, please reach out to us directly. We accept
+          contributions via check, bank transfer, and other methods.
+          All donors receive a written acknowledgment for tax purposes.
+        </p>
+        <button onclick="openDonationModal()" class="btn btn-primary btn-full">Get Donation Details</button>
+        <p class="donate-legal">
+          Khidmat Inc is a 501(c)(3) tax-exempt organization. EIN available
+          upon request. Donations may be tax-deductible; consult your tax advisor.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <p class="section-eyebrow center">Get in Touch</p>
+      <h2 class="center">Contact Us</h2>
+      <p class="section-intro center">
+        Whether you need help, want to volunteer, or would like to make a
+        donation — we'd love to hear from you.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-block">
+            <span class="contact-icon">&#128205;</span>
+            <div>
+              <strong>Address</strong>
+              <p>9400 Fircrest Ln<br />San Ramon, CA 94583</p>
+            </div>
+          </div>
+
+          <div class="contact-block">
+            <span class="contact-icon">&#9993;</span>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:khidmatezahra247@gmail.com">khidmatezahra247@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-block">
+            <span class="contact-icon">&#128222;</span>
+            <div>
+              <strong>Phone</strong>
+              <p><a href="tel:+19253364717">+1 (925) 336-4717</a></p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <!-- Web3Forms access key — replace with your key from web3forms.com -->
+          <input type="hidden" name="access_key" value="47b211a4-3002-46db-9602-989805d7c309" />
+          <input type="hidden" name="subject" value="Khidmat Inc — New Contact Form Message" />
+          <input type="hidden" name="from_name" value="Khidmat Inc Website" />
+          <input type="checkbox" name="botcheck" style="display:none;" />
+
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="reason">Reason for Contact</label>
+            <select id="reason" name="reason">
+              <option value="">Select one...</option>
+              <option value="help">I need assistance</option>
+              <option value="donate">I want to donate</option>
+              <option value="volunteer">I want to volunteer</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-note">&#128274; Your information is kept strictly confidential.</p>
+          <div class="form-success" id="formSuccess">
+            &#10003; Message sent! We'll be in touch soon.
+          </div>
+          <div class="form-error" id="formError">
+            &#9888; Something went wrong. Please email us directly at <a href="mailto:khidmatezahra247@gmail.com">khidmatezahra247@gmail.com</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- DONATION MODAL -->
+  <div class="donation-modal" id="donationModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="donation-overlay" onclick="closeDonationModal()"></div>
+    <div class="donation-modal-content">
+      <button class="modal-close" onclick="closeDonationModal()" aria-label="Close">&#10005;</button>
+      <div class="modal-header">
+        <img src="KhidmatInclogo.png" alt="Khidmat Inc" class="modal-logo" />
+        <h2 id="modalTitle">Donation Details</h2>
+        <p>100% of your donation supports families in need. Thank you for your generosity.</p>
+      </div>
+
+      <div class="modal-methods">
+
+        <!-- ZELLE -->
+        <div class="modal-method">
+          <div class="method-header">
+            <span class="method-icon">&#128247;</span>
+            <h3>Donate via Zelle</h3>
+          </div>
+          <p class="method-desc">Open your Zelle app or bank app, select <strong>Send Money</strong>, and enter the email below:</p>
+          <div class="zelle-email-box">
+            <span id="zelleEmail">khidmatezahra247@gmail.com</span>
+            <button class="copy-btn" onclick="copyEmail()" title="Copy email" aria-label="Copy email address">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+          <div class="copied-msg" id="copiedMsg">&#10003; Copied to clipboard!</div>
+          <div class="qr-wrap">
+            <img
+              src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=khidmatezahra247%40gmail.com&bgcolor=FFF8E1&color=1C1B18&margin=12"
+              alt="Zelle QR Code for khidmatezahra247@gmail.com"
+              class="qr-code"
+            />
+            <p class="qr-label">Scan with your Zelle or banking app</p>
+          </div>
+        </div>
+
+        <div class="method-divider"><span>or</span></div>
+
+        <!-- CREDIT / DEBIT CARD -->
+        <div class="modal-method">
+          <div class="method-header">
+            <span class="method-icon">&#128179;</span>
+            <h3>Donate by Card</h3>
+          </div>
+          <p class="method-desc">Securely donate using any credit or debit card. Your card details are encrypted and never stored on our servers.</p>
+          <div class="card-logos">
+            <span class="card-badge">VISA</span>
+            <span class="card-badge">Mastercard</span>
+            <span class="card-badge">Amex</span>
+            <span class="card-badge">Discover</span>
+          </div>
+
+          <!-- Amount selector -->
+          <div class="amount-selector">
+            <p class="amount-label">Select donation amount:</p>
+            <div class="amount-buttons">
+              <button class="amount-btn" onclick="setAmount(10)">$10</button>
+              <button class="amount-btn active" onclick="setAmount(25)">$25</button>
+              <button class="amount-btn" onclick="setAmount(50)">$50</button>
+              <button class="amount-btn" onclick="setAmount(100)">$100</button>
+            </div>
+            <div class="custom-amount-wrap">
+              <span class="currency-sign">$</span>
+              <input type="number" id="customAmount" placeholder="Other amount" min="1" step="1" oninput="setCustomAmount(this.value)" />
+            </div>
+          </div>
+
+          <!-- Stripe Payment Element mounts here -->
+          <div id="stripe-payment-section" style="display:none;">
+            <div id="payment-element"></div>
+            <div id="stripe-error" class="stripe-error-msg"></div>
+            <button id="submit-payment" class="btn btn-primary btn-full stripe-btn" onclick="submitStripePayment()">
+              &#128274; Donate $<span id="pay-amount-label">25</span> Securely
+            </button>
+          </div>
+
+          <button id="proceed-to-card" class="btn btn-primary btn-full stripe-btn" onclick="initStripePayment()">
+            &#128274; Donate Securely with Card
+          </button>
+
+          <p class="stripe-note">&#128100; Payments processed by Stripe — PCI-DSS Level 1 certified.</p>
+        </div>
+
+      </div>
+
+      <p class="modal-legal">Khidmat Inc is a 501(c)(3) tax-exempt non-profit. Donations may be tax-deductible. A written acknowledgment will be provided upon request.</p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="KhidmatInclogo.png" alt="Khidmat Inc" class="footer-logo-img" />
+        <p>Providing compassionate support to individuals and families in need.</p>
+        <p class="footer-legal">
+          Khidmat Inc is a 501(c)(3) tax-exempt non-profit organization.<br />
+          9400 Fircrest Ln, San Ramon, CA 94583
+        </p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#how-we-work">How We Work</a></li>
+          <li><a href="#disaster-relief">Disaster Relief</a></li>
+          <li><a href="#get-help">Get Help</a></li>
+          <li><a href="#donate">Donate</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#programs">Housing Assistance</a></li>
+          <li><a href="#programs">Food Support</a></li>
+          <li><a href="#programs">Utility Relief</a></li>
+          <li><a href="#programs">Emergency Funds</a></li>
+          <li><a href="#programs">Long-Term Support</a></li>
+          <li><a href="#disaster-relief">Disaster Relief</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 Khidmat Inc. All rights reserved. &nbsp;|&nbsp; 501(c)(3) Tax-Exempt Non-Profit</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Donation Modal ──────────────────────────────────────────────
+    let stripe, stripeElements, donationAmount = 25;
+
+    function openDonationModal() {
+      document.getElementById('donationModal').classList.add('open');
+      document.body.style.overflow = 'hidden';
+      resetCardSection();
+    }
+
+    function closeDonationModal() {
+      document.getElementById('donationModal').classList.remove('open');
+      document.body.style.overflow = '';
+      resetCardSection();
+    }
+
+    function resetCardSection() {
+      document.getElementById('stripe-payment-section').style.display = 'none';
+      document.getElementById('proceed-to-card').style.display        = 'block';
+      document.getElementById('stripe-error').textContent             = '';
+      document.getElementById('customAmount').value                   = '';
+      setAmount(25);
+      if (stripeElements) { stripeElements.getElement('payment')?.unmount(); stripeElements = null; }
+    }
+
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeDonationModal(); });
+
+    // ── Amount selector ─────────────────────────────────────────────
+    function setAmount(val) {
+      donationAmount = val;
+      document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.amount-btn').forEach(b => {
+        if (b.textContent === '$' + val) b.classList.add('active');
+      });
+      document.getElementById('customAmount').value  = '';
+      document.getElementById('pay-amount-label').textContent = val;
+    }
+
+    function setCustomAmount(val) {
+      document.querySelectorAll('.amount-btn').forEach(b => b.classList.remove('active'));
+      donationAmount = parseFloat(val) || 0;
+      document.getElementById('pay-amount-label').textContent = donationAmount || '—';
+    }
+
+    // ── Stripe integration ──────────────────────────────────────────
+    async function initStripePayment() {
+      if (!donationAmount || donationAmount < 1) {
+        alert('Please enter a donation amount of at least $1.');
+        return;
+      }
+
+      const proceedBtn = document.getElementById('proceed-to-card');
+      proceedBtn.disabled    = true;
+      proceedBtn.textContent = 'Loading…';
+
+      try {
+        // Load publishable key from server
+        if (!stripe) {
+          const cfg = await fetch('/config').then(r => r.json());
+          stripe    = Stripe(cfg.publishableKey);
+        }
+
+        // Create PaymentIntent on the server
+        const { clientSecret, error: serverError } = await fetch('/create-payment-intent', {
+          method:  'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body:    JSON.stringify({ amount: donationAmount })
+        }).then(r => r.json());
+
+        if (serverError) throw new Error(serverError);
+
+        // Mount Stripe PaymentElement
+        stripeElements = stripe.elements({ clientSecret, appearance: {
+          theme: 'stripe',
+          variables: { colorPrimary: '#FFC107', colorText: '#1C1B18', borderRadius: '12px' }
+        }});
+
+        const paymentEl = stripeElements.create('payment');
+        paymentEl.mount('#payment-element');
+
+        document.getElementById('stripe-payment-section').style.display = 'block';
+        document.getElementById('pay-amount-label').textContent          = donationAmount;
+        proceedBtn.style.display = 'none';
+
+      } catch (err) {
+        document.getElementById('stripe-error').textContent = 'Error: ' + err.message;
+        proceedBtn.disabled    = false;
+        proceedBtn.textContent = '🔒 Donate Securely with Card';
+      }
+    }
+
+    async function submitStripePayment() {
+      const submitBtn = document.getElementById('submit-payment');
+      const errorDiv  = document.getElementById('stripe-error');
+      submitBtn.disabled    = true;
+      submitBtn.textContent = 'Processing…';
+      errorDiv.textContent  = '';
+
+      const { error } = await stripe.confirmPayment({
+        elements: stripeElements,
+        confirmParams: { return_url: window.location.href + '?donated=true' }
+      });
+
+      if (error) {
+        errorDiv.textContent  = error.message;
+        submitBtn.disabled    = false;
+        submitBtn.innerHTML   = '&#128274; Donate $<span id="pay-amount-label">' + donationAmount + '</span> Securely';
+      }
+    }
+
+    // Show thank-you if returned from Stripe redirect
+    window.addEventListener('load', () => {
+      if (window.location.search.includes('donated=true')) {
+        setTimeout(() => {
+          openDonationModal();
+          document.getElementById('stripe-payment-section').style.display = 'none';
+          document.getElementById('proceed-to-card').style.display        = 'none';
+          document.querySelector('.modal-header p').textContent =
+            '🎉 Thank you for your generous donation! A receipt has been sent to your email.';
+        }, 500);
+      }
+    });
+
+    // ── Copy Zelle email ────────────────────────────────────────────
+    function copyEmail() {
+      navigator.clipboard.writeText('khidmatezahra247@gmail.com').then(() => {
+        const msg = document.getElementById('copiedMsg');
+        msg.style.display = 'block';
+        setTimeout(() => { msg.style.display = 'none'; }, 2500);
+      });
+    }
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 70;
+          const top = target.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+
+    // Sticky nav shadow
+    window.addEventListener('scroll', () => {
+      const header = document.querySelector('.nav-header');
+      header.classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // Mobile menu
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+
+    // ----------------------------------------------------------------
+    // Contact form — Web3Forms
+    // SETUP: Go to web3forms.com, enter khidmatezahra247@gmail.com,
+    // get your free access key, then replace YOUR_WEB3FORMS_ACCESS_KEY
+    // in the hidden input field above with your actual key.
+    // ----------------------------------------------------------------
+    async function handleSubmit(e) {
+      e.preventDefault();
+      const form      = e.target;
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const success   = document.getElementById('formSuccess');
+      const error     = document.getElementById('formError');
+
+      submitBtn.disabled    = true;
+      submitBtn.textContent = 'Sending…';
+      success.style.display = 'none';
+      error.style.display   = 'none';
+
+      try {
+        const res  = await fetch('https://api.web3forms.com/submit', {
+          method:  'POST',
+          headers: { 'Accept': 'application/json' },
+          body:    new FormData(form)
+        });
+        const data = await res.json();
+
+        if (data.success) {
+          success.style.display = 'block';
+          form.reset();
+          setTimeout(() => { success.style.display = 'none'; }, 5000);
+        } else {
+          throw new Error(data.message);
+        }
+      } catch (err) {
+        error.style.display = 'block';
+        setTimeout(() => { error.style.display = 'none'; }, 8000);
+      } finally {
+        submitBtn.disabled    = false;
+        submitBtn.textContent = 'Send Message';
+      }
+    }
+
+    // Intersection observer for fade-in animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.program-card, .step, .stat-item, .contact-block, .how-card, .board-card, .disaster-step, .goods-item').forEach(el => {
+      el.classList.add('fade-in');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
